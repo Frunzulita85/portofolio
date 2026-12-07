@@ -85,6 +85,28 @@ export const projects: Project[] = [
     isWorking: true,
   },
   {
+    title: 'Tabulo',
+    description:
+      'B2B SaaS platform for automated extraction, validation, and categorized Excel (.xlsx) export of invoices, receipts, CMR consignment notes, delivery notes, route sheets, and contracts, with Stripe subscriptions and guest demo testing.',
+    image: '/project/tabulo.png',
+    link: 'https://tabulo.eu',
+    technologies: [
+      { name: 'Python', icon: <PythonIcon key="python" /> },
+      { name: 'FastAPI', icon: <FastApiIcon key="fastapi" /> },
+      { name: 'PostgreSQL', icon: <PostgreSQL key="postgresql" /> },
+      { name: 'Next.js', icon: <NextJs key="nextjs" /> },
+      { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
+      { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },
+      { name: 'Vercel', icon: <Vercel key="vercel" /> },
+      { name: 'GitHub', icon: <Github key="github" /> },
+    ],
+    github: 'https://github.com/Frunzulita85',
+    live: 'https://tabulo.eu',
+    details: true,
+    projectDetailsPageSlug: '/projects/tabulo',
+    isWorking: true,
+  },
+  {
     title: 'Barber Shop Website',
     description:
       'Modern web application built for a local barbershop showcase, highlighting services, styling sections, and clean mobile-first layout.',
