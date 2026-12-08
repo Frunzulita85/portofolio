@@ -3,6 +3,7 @@ import Html from '@/components/technologies/Html';
 import JavaScript from '@/components/technologies/JavaScript';
 import NextJs from '@/components/technologies/NextJs';
 import PostgreSQL from '@/components/technologies/PostgreSQL';
+import ReactIcon from '@/components/technologies/ReactIcon';
 import TailwindCss from '@/components/technologies/TailwindCss';
 import TypeScript from '@/components/technologies/TypeScript';
 import Vercel from '@/components/technologies/Vercel';
@@ -96,6 +97,11 @@ export const experiences: Experience[] = [
         icon: <PostgreSQL />,
       },
       {
+        name: 'React',
+        href: 'https://react.dev/',
+        icon: <ReactIcon />,
+      },
+      {
         name: 'Next.js',
         href: 'https://nextjs.org/',
         icon: <NextJs />,
@@ -109,6 +115,64 @@ export const experiences: Experience[] = [
         name: 'JavaScript',
         href: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
         icon: <JavaScript />,
+      },
+      {
+        name: 'Tailwind CSS',
+        href: 'https://tailwindcss.com/',
+        icon: <TailwindCss />,
+      },
+      {
+        name: 'Vercel',
+        href: 'https://vercel.com/',
+        icon: <Vercel />,
+      },
+    ],
+  },
+  {
+    isCurrent: true,
+    company: 'Tabulo',
+    position: 'Founder & Full-Stack Engineer',
+    location: 'Brasov, Romania',
+    image: '/company/tabulo.png',
+    description: [
+      'Built an automated document extraction and validation SaaS platform for invoices, receipts, CMR consignment notes, delivery notes, route sheets, and bank statements.',
+      'Implemented financial and balance reconciliation checks along with categorized Excel (.xlsx) exports.',
+      'Developed the web interface with React, Next.js, TypeScript, and Tailwind CSS, backed by Python, FastAPI, and PostgreSQL.',
+    ],
+    startDate: '2026',
+    endDate: 'Present',
+    website: 'https://tabulo.eu',
+    github: 'https://github.com/Frunzulita85',
+    technologies: [
+      {
+        name: 'Python',
+        href: 'https://www.python.org/',
+        icon: <PythonIcon />,
+      },
+      {
+        name: 'FastAPI',
+        href: 'https://fastapi.tiangolo.com/',
+        icon: <FastApiIcon />,
+      },
+      {
+        name: 'PostgreSQL',
+        href: 'https://www.postgresql.org/',
+        icon: <PostgreSQL />,
+      },
+      {
+        name: 'React',
+        href: 'https://react.dev/',
+        icon: <ReactIcon />,
+      },
+      {
+        name: 'Next.js',
+        href: 'https://nextjs.org/',
+        icon: <NextJs />,
+      },
+      {
+        name: 'TypeScript',
+        href: 'https://www.typescriptlang.org/',
+        icon: <TypeScript />,
       },
       {
         name: 'Tailwind CSS',
@@ -138,6 +202,11 @@ export const experiences: Experience[] = [
     website: 'https://www.dirigintefrunza.ro',
     github: 'https://github.com/Frunzulita85',
     technologies: [
+      {
+        name: 'React',
+        href: 'https://react.dev/',
+        icon: <ReactIcon />,
+      },
       {
         name: 'Next.js',
         href: 'https://nextjs.org/',
