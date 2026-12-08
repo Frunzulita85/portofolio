@@ -4,6 +4,7 @@ import Html from '@/components/technologies/Html';
 import JavaScript from '@/components/technologies/JavaScript';
 import NextJs from '@/components/technologies/NextJs';
 import PostgreSQL from '@/components/technologies/PostgreSQL';
+import ReactIcon from '@/components/technologies/ReactIcon';
 import TailwindCss from '@/components/technologies/TailwindCss';
 import TypeScript from '@/components/technologies/TypeScript';
 import Vercel from '@/components/technologies/Vercel';
@@ -51,6 +52,7 @@ export const projects: Project[] = [
       { name: 'Python', icon: <PythonIcon key="python" /> },
       { name: 'FastAPI', icon: <FastApiIcon key="fastapi" /> },
       { name: 'PostgreSQL', icon: <PostgreSQL key="postgresql" /> },
+      { name: 'React', icon: <ReactIcon key="react" /> },
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },
@@ -70,6 +72,7 @@ export const projects: Project[] = [
     image: '/project/dirigintefrunza.png',
     link: 'https://www.dirigintefrunza.ro',
     technologies: [
+      { name: 'React', icon: <ReactIcon key="react" /> },
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },
@@ -87,13 +90,14 @@ export const projects: Project[] = [
   {
     title: 'Tabulo',
     description:
-      'B2B SaaS platform for automated extraction, validation, and categorized Excel (.xlsx) export of invoices, receipts, CMR consignment notes, delivery notes, route sheets, and contracts, with Stripe subscriptions and guest demo testing.',
+      'B2B SaaS platform for automated extraction, validation, and categorized Excel (.xlsx) export of invoices, receipts, CMR consignment notes, delivery notes, route sheets, and bank statements, with Stripe subscriptions and guest demo testing.',
     image: '/project/tabulo.png',
     link: 'https://tabulo.eu',
     technologies: [
       { name: 'Python', icon: <PythonIcon key="python" /> },
       { name: 'FastAPI', icon: <FastApiIcon key="fastapi" /> },
       { name: 'PostgreSQL', icon: <PostgreSQL key="postgresql" /> },
+      { name: 'React', icon: <ReactIcon key="react" /> },
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },
@@ -113,6 +117,7 @@ export const projects: Project[] = [
     image: '/project/cutcraft.png',
     link: 'https://cutcraft-barber-shop.onrender.com',
     technologies: [
+      { name: 'React', icon: <ReactIcon key="react" /> },
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'JavaScript', icon: <JavaScript key="javascript" /> },
@@ -132,6 +137,7 @@ export const projects: Project[] = [
     image: '/project/electric.png',
     link: 'https://demoelectric-one.vercel.app/',
     technologies: [
+      { name: 'React', icon: <ReactIcon key="react" /> },
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },
@@ -151,6 +157,7 @@ export const projects: Project[] = [
     image: '/project/terapeut.png',
     link: 'https://demowebsiteterapeut.vercel.app/',
     technologies: [
+      { name: 'React', icon: <ReactIcon key="react" /> },
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },
@@ -170,6 +177,7 @@ export const projects: Project[] = [
     image: '/project/vulcanizare.png',
     link: 'https://vulcanizaremobila-demo-two.vercel.app/',
     technologies: [
+      { name: 'React', icon: <ReactIcon key="react" /> },
       { name: 'Next.js', icon: <NextJs key="nextjs" /> },
       { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
       { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },

@@ -96,12 +96,17 @@ export const heroConfig = {
       href: 'https://www.postgresql.org/',
       component: 'PostgreSQL',
     },
+    {
+      name: 'React',
+      href: 'https://react.dev/',
+      component: 'ReactIcon',
+    },
   ],
 
   // Description Configuration
   description: {
     template:
-      'Founder of <b>LeadAtlas.io</b> and creator of <b>DiriginteFrunza.ro</b>, building and scaling full-stack web applications and SaaS products using {skills:0}, {skills:1}, {skills:2}, {skills:3}, {skills:4} and {skills:5}. Focused on <b>REST APIs</b>, async data pipelines, Stripe billing, and CI/CD.',
+      'Founder of <b>LeadAtlas.io</b> and creator of <b>DiriginteFrunza.ro</b>, building and scaling full-stack web applications and SaaS products using {skills:0}, {skills:1}, {skills:2}, {skills:3}, {skills:4}, {skills:5} and {skills:6}. Focused on <b>REST APIs</b>, async data pipelines, Stripe billing, and CI/CD.',
   },
 
   // Buttons Configuration
