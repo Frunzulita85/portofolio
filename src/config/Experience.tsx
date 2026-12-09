@@ -130,10 +130,10 @@ export const experiences: Experience[] = [
   },
   {
     isCurrent: true,
-    company: 'Tabulo',
+    company: 'Extravo',
     position: 'Founder & Full-Stack Engineer',
     location: 'Brasov, Romania',
-    image: '/company/tabulo.png',
+    image: '/company/extravo.png',
     description: [
       'Built an automated document extraction and validation SaaS platform for invoices, receipts, CMR consignment notes, delivery notes, route sheets, and bank statements.',
       'Implemented financial and balance reconciliation checks along with categorized Excel (.xlsx) exports.',
@@ -141,7 +141,7 @@ export const experiences: Experience[] = [
     ],
     startDate: '2026',
     endDate: 'Present',
-    website: 'https://tabulo.eu',
+    website: 'https://extravo.ro',
     github: 'https://github.com/Frunzulita85',
     technologies: [
       {

@@ -88,11 +88,11 @@ export const projects: Project[] = [
     isWorking: true,
   },
   {
-    title: 'Tabulo',
+    title: 'Extravo',
     description:
       'B2B SaaS platform for automated extraction, validation, and categorized Excel (.xlsx) export of invoices, receipts, CMR consignment notes, delivery notes, route sheets, and bank statements, with Stripe subscriptions and guest demo testing.',
     image: '/project/tabulo.png',
-    link: 'https://tabulo.eu',
+    link: 'https://extravo.ro',
     technologies: [
       { name: 'Python', icon: <PythonIcon key="python" /> },
       { name: 'FastAPI', icon: <FastApiIcon key="fastapi" /> },
@@ -105,9 +105,9 @@ export const projects: Project[] = [
       { name: 'GitHub', icon: <Github key="github" /> },
     ],
     github: 'https://github.com/Frunzulita85',
-    live: 'https://tabulo.eu',
+    live: 'https://extravo.ro',
     details: true,
-    projectDetailsPageSlug: '/projects/tabulo',
+    projectDetailsPageSlug: '/projects/extravo',
     isWorking: true,
   },
   {
