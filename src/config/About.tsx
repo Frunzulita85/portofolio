@@ -111,5 +111,5 @@ export const mySkills: SkillItem[] = [
 
 export const about = {
   name: 'Calin Frunza',
-  description: `Software Engineer and Python Full-Stack Developer based in Brasov, Romania, building and scaling full-stack web applications and SaaS products. Founder of LeadAtlas.io and developer of DiriginteFrunza.ro, focused on FastAPI REST APIs, async data pipelines, PostgreSQL, Next.js, Stripe billing, and CI/CD.`,
+  description: `Software Engineer and Python Full-Stack Developer based in Brasov, Romania, building and scaling full-stack web applications and SaaS products. Founder of LeadAtlas.io and Extravo, and developer of DiriginteFrunza.ro, focused on FastAPI REST APIs, async data pipelines, PostgreSQL, Next.js, Stripe billing, and CI/CD.`,
 };
