@@ -135,7 +135,7 @@ export const experiences: Experience[] = [
     location: 'Brasov, Romania',
     image: '/company/extravo.png',
     description: [
-      'Built an automated document extraction and validation SaaS platform for invoices, receipts, CMR consignment notes, delivery notes, route sheets, and bank statements.',
+      'Built an AI-powered document extraction and validation SaaS platform for invoices, receipts, CMR consignment notes, transport orders, delivery notes, route sheets, and bank statements.',
       'Implemented financial and balance reconciliation checks along with categorized Excel (.xlsx) exports.',
       'Developed the web interface with React, Next.js, TypeScript, and Tailwind CSS, backed by Python, FastAPI, and PostgreSQL.',
     ],
