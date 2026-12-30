@@ -190,4 +190,24 @@ export const projects: Project[] = [
     projectDetailsPageSlug: '/projects/vulcanizare-mobila',
     isWorking: true,
   },
+  {
+    title: 'Timber Depot Presentation Demo (Brașov)',
+    description:
+      'Romanian-localized Next.js presentation website for a timber depot in Brașov, featuring product catalogs, interactive gallery with lightbox, Framer Motion animations, and an embedded map with route directions.',
+    image: '/project/depozit-cherestea.png',
+    link: 'https://depozitcheresteademo.vercel.app/',
+    technologies: [
+      { name: 'React', icon: <ReactIcon key="react" /> },
+      { name: 'Next.js', icon: <NextJs key="nextjs" /> },
+      { name: 'TypeScript', icon: <TypeScript key="typescript" /> },
+      { name: 'Tailwind CSS', icon: <TailwindCss key="tailwindcss" /> },
+      { name: 'Vercel', icon: <Vercel key="vercel" /> },
+      { name: 'GitHub', icon: <Github key="github" /> },
+    ],
+    github: 'https://github.com/Frunzulita85/depozit_cherestea_demo',
+    live: 'https://depozitcheresteademo.vercel.app/',
+    details: true,
+    projectDetailsPageSlug: '/projects/depozit-cherestea',
+    isWorking: true,
+  },
 ];
